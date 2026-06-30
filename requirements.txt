@@ -1,6 +1,7 @@
-streamlit
-onnxruntime
-pandas
-numpy
-pymatgen
-matminer
+streamlit==1.57.0
+onnxruntime==1.26.0
+pandas==2.3.3
+numpy==2.3.3
+pymatgen==2026.5.4
+matminer==0.10.1
+setuptools>=75
