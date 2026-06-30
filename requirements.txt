@@ -1,0 +1,6 @@
+streamlit
+onnxruntime
+pandas
+numpy
+pymatgen
+matminer
